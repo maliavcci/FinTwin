@@ -1,0 +1,32 @@
+# Genel
+.DS_Store
+.env
+.env.*
+
+# Node / Frontend
+node_modules/
+.expo/
+dist/
+build/
+
+# Python / Backend / AI
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# Editor / OS
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Database
+*.sqlite
+*.db
+
+# Secrets
+*.key
+*.pem
